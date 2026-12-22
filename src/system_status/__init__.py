@@ -1,0 +1,1 @@
+"""System status application package."""
